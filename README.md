@@ -4,6 +4,10 @@
 
 В главной репозитории запустить команды:
 ```
+git clone
+
+cd ./Maximum-Carriage
+
 npm install -g pnpm
 
 pnpm install
